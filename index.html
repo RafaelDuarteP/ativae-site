@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#010047">
+    <title>ATIVAE — Em manutenção</title>
+
+    <style>
+        :root {
+            --azul: #010047;
+            --amarelo: #ffb400;
+            --branco: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--azul);
+            color: var(--branco);
+            overflow: hidden;
+        }
+
+        .page {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding: 40px 20px;
+        }
+
+        /* Detalhes decorativos */
+        .page::before,
+        .page::after {
+            content: "";
+            position: absolute;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 180, 0, 0.16);
+            pointer-events: none;
+        }
+
+        .page::before {
+            width: 520px;
+            height: 520px;
+            top: -280px;
+            right: -180px;
+        }
+
+        .page::after {
+            width: 420px;
+            height: 420px;
+            bottom: -250px;
+            left: -180px;
+        }
+
+        .content {
+            width: min(680px, 100%);
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo {
+            width: min(230px, 65vw);
+            height: auto;
+            margin-bottom: 38px;
+            filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.22));
+        }
+
+        .line {
+            width: 56px;
+            height: 5px;
+            background: var(--amarelo);
+            border-radius: 5px;
+            margin: 0 auto 28px;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            line-height: 1.1;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        p {
+            max-width: 560px;
+            margin: 0 auto;
+            color: rgba(255, 255, 255, 0.82);
+            font-size: clamp(1rem, 2vw, 1.15rem);
+            line-height: 1.7;
+        }
+
+        .status {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 34px;
+            padding: 11px 18px;
+            border: 1px solid rgba(255, 180, 0, 0.45);
+            border-radius: 999px;
+            color: var(--amarelo);
+            font-size: 0.9rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--amarelo);
+            animation: pulse 1.8s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.45; transform: scale(0.75); }
+        }
+
+        footer {
+            position: absolute;
+            bottom: 24px;
+            left: 20px;
+            right: 20px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.42);
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 480px) {
+            .logo {
+                margin-bottom: 30px;
+            }
+
+            .content {
+                padding: 0 10px;
+            }
+
+            footer {
+                bottom: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="page">
+        <section class="content">
+            <img
+                class="logo"
+                src="logo ativae com borda preta.png"
+                alt="ATIVAE"
+            >
+
+            <div class="line"></div>
+
+            <h1>Site em manutenção</h1>
+
+            <p>
+                Estamos preparando tudo para oferecer uma experiência ainda melhor.
+                Em breve, nosso site estará disponível novamente.
+            </p>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Em breve
+            </div>
+        </section>
+
+        <footer>
+            © ATIVAE — Todos os direitos reservados.
+        </footer>
+    </main>
+</body>
+</html>
