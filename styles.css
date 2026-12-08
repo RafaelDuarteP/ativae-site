@@ -361,12 +361,57 @@
         }
 
         .intro-copy {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            box-sizing: border-box;
             padding-block: 20px;
         }
 
         .intro-copy p {
             margin: 0 0 16px;
             color: var(--muted);
+        }
+
+        .instagram-link {
+            display: inline-flex;
+            width: 44px;
+            height: 44px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            color: var(--purple-dark);
+            background: var(--yellow);
+            transition: transform 160ms ease, box-shadow 160ms ease;
+        }
+
+        .instagram-link:hover,
+        .instagram-link:focus-visible {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgb(0 0 0 / 18%);
+        }
+
+        .instagram-icon {
+            display: block;
+            width: 23px;
+            height: 23px;
+            aspect-ratio: 1 / 1;
+            background-color: currentColor;
+            mask: url("instagram.svg") center / contain no-repeat;
+            -webkit-mask: url("instagram.svg") center / contain no-repeat;
+        }
+
+        .instagram-link-project {
+            width: 25%;
+            height: auto;
+            flex: 0 0 auto;
+            aspect-ratio: 1 / 1;
+            border-radius: 12px;
+        }
+
+        .instagram-link-project .instagram-icon {
+            width: 80%;
+            height: auto;
         }
 
         .founders {
@@ -753,6 +798,32 @@
 
         .site-footer p {
             margin: 0;
+        }
+
+        .site-footer .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .instagram-link-footer {
+            width: 24px;
+            height: 24px;
+            color: inherit;
+            background: transparent;
+            border-radius: 0;
+        }
+
+        .instagram-link-footer .instagram-icon {
+            width: 16px;
+            height: 16px;
+        }
+
+        .instagram-link-footer:hover,
+        .instagram-link-footer:focus-visible {
+            transform: none;
+            box-shadow: none;
         }
 
         :focus-visible {
